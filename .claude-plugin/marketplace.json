@@ -1,0 +1,23 @@
+{
+  "name": "compatibility-matrix",
+  "owner": {
+    "name": "Wanbinyu",
+    "url": "https://github.com/Wanbinyu"
+  },
+  "metadata": {
+    "description": "Build a consumer blast-radius matrix for an API change. Use when asking who breaks if a field, endpoint, status code, or auth changes; planning migrations; or \"/api-compat\", \"blast radius\", \"consum...",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "compatibility-matrix",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Build a consumer blast-radius matrix for an API change. Use when asking who breaks if a field, endpoint, status code, or auth changes; planning migrations; or \"/api-compat\", \"blast radius\", \"consum...",
+      "keywords": [
+        "agent-skills",
+        "compatibility-matrix"
+      ]
+    }
+  ]
+}

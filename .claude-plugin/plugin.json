@@ -1,0 +1,17 @@
+{
+  "name": "compatibility-matrix",
+  "version": "0.1.0",
+  "description": "Build a consumer blast-radius matrix for an API change. Use when asking who breaks if a field, endpoint, status code, or auth changes; planning migrations; or \"/api-compat\", \"blast radius\", \"consum...",
+  "author": {
+    "name": "Wanbinyu",
+    "url": "https://github.com/Wanbinyu"
+  },
+  "homepage": "https://github.com/Wanbinyu/skill-compatibility-matrix",
+  "repository": "https://github.com/Wanbinyu/skill-compatibility-matrix",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "compatibility-matrix"
+  ]
+}

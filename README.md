@@ -2,20 +2,14 @@
 
 **English** | [中文](README.zh-CN.md)
 
-<p align="center">
-  <strong>Standalone Agent Skill</strong> · <code>compatibility-matrix</code>
-</p>
-
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT" /></a>
-  <a href="https://github.com/agentskills/agentskills"><img src="https://img.shields.io/badge/format-Agent%20Skills-111827" alt="Agent Skills" /></a>
-</p>
-
-Build a consumer blast-radius matrix for an API change. Use when asking who breaks if a field, endpoint, status code, or auth changes; planning migrations; or "/api-compat", "blast radius", "consumer impact", or in Chinese "谁会挂", "影响面", "兼容矩阵", "调用方影响". This is impact analysis, not API style design.
+<p align="center"><strong>One skill. Install in 30 seconds. Use in Claude / Codex / Cursor.</strong></p>
+<p align="center"><code>compatibility-matrix</code> · MIT · Agent Skills format</p>
 
 ---
 
-## Install (Claude Code)
+## Start here
+
+### Install
 
 ```powershell
 git clone https://github.com/Wanbinyu/skill-compatibility-matrix.git
@@ -26,57 +20,40 @@ cd skill-compatibility-matrix
 ```bash
 git clone https://github.com/Wanbinyu/skill-compatibility-matrix.git
 cd skill-compatibility-matrix
-chmod +x scripts/install.sh
-./scripts/install.sh --claude
+chmod +x scripts/install.sh && ./scripts/install.sh --claude
 ```
 
-Claude skill id remains **`compatibility-matrix`** (no `skill-` prefix):
+→ `~/.claude/skills/compatibility-matrix/` · **Restart Claude Code**
 
-`~/.claude/skills/compatibility-matrix/`
+### Then say (examples)
 
-Restart Claude Code after install.
+- *Use the `compatibility-matrix` skill on my current change.*
+- Or any phrase matching the triggers in `SKILL.md` frontmatter (EN + ZH).
+
+---
+
+## What this skill is for
+
+Build a consumer blast-radius matrix for an API change. Use when asking who breaks if a field, endpoint, status code, or auth changes; planning migrations; or "/api-compat", "blast radius", "consumer impact", or in Chinese "谁会挂", "影响面", "兼容矩阵", "调用方影响". This is impact analysis, not API style design.
+
+Full workflow (steps, exit criteria, report template): **[`SKILL.md`](SKILL.md)**
+
+> Human docs: EN + [中文](README.zh-CN.md).  
+> `SKILL.md` body is English so agents execute consistently.
+
+---
+
+## One skill = one project
+
+- This repo: **only** `compatibility-matrix`
+- Bulk packs: [api-platform-skills](https://github.com/Wanbinyu/api-platform-skills)
+- All solo skills: https://github.com/Wanbinyu?tab=repositories&q=skill-
 
 ### Plugin
 
 ```text
 /plugin marketplace add Wanbinyu/skill-compatibility-matrix
 /plugin install compatibility-matrix@compatibility-matrix
-/reload-plugins
-```
-
----
-
-## What this skill does
-
-See [`SKILL.md`](SKILL.md) (same as `skills/compatibility-matrix/SKILL.md`).
-
-The YAML `description` at the top of `SKILL.md` holds triggers (often EN + ZH).
-
-> **Note:** `SKILL.md` body is English so agents follow instructions reliably.  
-> Human docs are bilingual: this file + [`README.zh-CN.md`](README.zh-CN.md).
-
----
-
-## One skill = one project
-
-This repo ships **only this skill**.  
-Bulk install of related skills:
-
-- Collection: [api-platform-skills](https://github.com/Wanbinyu/api-platform-skills)
-- Catalog: [`CATALOG.md`](../CATALOG.md) / [`CATALOG.zh-CN.md`](../CATALOG.zh-CN.md) (local `G:\\skill\\solo`)
-
----
-
-## Layout
-
-```text
-skill-compatibility-matrix/   (GitHub)  or  solo/compatibility-matrix/  (local)
-  README.md              # English
-  README.zh-CN.md        # Chinese
-  SKILL.md
-  skills/compatibility-matrix/SKILL.md
-  scripts/install.ps1
-  .claude-plugin/
 ```
 
 ## License
